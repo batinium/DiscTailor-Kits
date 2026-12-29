@@ -1,0 +1,15 @@
+# Only contribution data and reviewed public catalogue documents belong here.
+*
+!/.gitignore
+!/README.md
+!/CONTRIBUTING.md
+!/AGENTS.md
+!/.github/
+!/.github/PULL_REQUEST_TEMPLATE.md
+!/preview/
+!/preview/catalog.json
+!/kits/
+!/kits/*/
+!/kits/*/*/
+!/kits/*/*/*/
+!/kits/*/*/*/profile.json
