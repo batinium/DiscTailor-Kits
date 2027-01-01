@@ -1,6 +1,6 @@
 ## Disc revision
 
-Title, region, serial and revision
+Original console, title, region, serial and revision
 
 ## Kit change
 
@@ -8,7 +8,7 @@ New profile or update, profile version, and a short description
 
 ## Evidence
 
-App or source version and platform
+App or source version and exact platform ID (for example, `ios-arm64`)
 
 - Build
 - First picture
@@ -18,6 +18,7 @@ App or source version and platform
 - Save reload
 
 Mark every item as verified or untested and describe the observed result. Keep untested profile fields false.
+Adding a platform to `requires.platforms` is not evidence of a successful build, first picture or gameplay check.
 
 ## Identity and version history
 

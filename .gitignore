@@ -8,8 +8,11 @@
 !/.github/PULL_REQUEST_TEMPLATE.md
 !/preview/
 !/preview/catalog.json
+!/console-index.json
 !/kits/
 !/kits/*/
 !/kits/*/*/
 !/kits/*/*/*/
-!/kits/*/*/*/profile.json
+!/kits/*/*/*/*/
+!/kits/*/*/*/*/profile.json
+!/catalog.json

@@ -6,6 +6,6 @@ This repository is a manually reviewed data catalogue for DiscTailor standard ki
 - Never push, publish, sign, create tags, change remotes or modify a posting safeguard. Stop on a rejection. A person publishes approved data.
 - Keep contributions to standard `profile.json` data under `kits/`. Do not add scripts, actions, bots, generated defaults, binaries, assets, game content, discs, saves, logs, keys or credentials.
 - Use the contributor guide for exact-disc identity, immutable versions and evidence. Never invent verification results.
-- Leave `preview/catalog.json` to the owner. It contains signed Android preview defaults and reviewed kit versions.
+- Leave `catalog.json`, `preview/catalog.json` and the generated console index to the owner. Production and preview use different verification keys. Platform labels do not establish app availability or boot or gameplay evidence.
 - A profile validator can check shape and identity fields. It cannot establish that a game boots or plays.
 - Keep this repository free of build and release tooling. Community submissions receive manual review.
