@@ -4,6 +4,19 @@
 
 A title kit tells DiscTailor which settings or supported features to use for an exact PS2 disc revision. A kit can adjust existing options such as menu timing or HUD scaling. Reviewed instruction changes for a matching disc can ship in a standard kit and require rebuilding its personal pack. A new renderer feature or compiler fix still needs an app or tool update.
 
+The [Library](catalogue.json) lists games and previews. Futurama and Metal Gear Solid: Portable Ops are previews only. The [mod catalogue](mods.json) lists recipes and author links. Neither file can authorize an installation.
+
+## Production kits · revision 1
+
+The first row for each game is its latest kit. DiscTailor checks the exact disc fingerprint and platform before offering it. See the [signed catalogue](catalog.json) for settings and requirements.
+
+| Game | Disc | Kit | Minimum app | Release notes | Included settings | Verified tests |
+| --- | --- | --- | --- | --- | --- | --- |
+| Bully | `SLUS_212.69` | 1.0.0 | 0.1.0 | Mailbox Armageddon keeps targets distinct and restores gravity. | `depth_of_field`, `iop_yield_urgent`, `script_fixes` | None recorded |
+| Liberty City Stories | `SLUS_214.23` | 1.0.0 | 0.1.0 | Menu frames, game timing and HUD scaling. | `hud`, `menu_frames`, `timing` | None recorded |
+| San Andreas | `SLUS_209.46` | 1.0.0 | 0.1.0 | HUD scaling and post-processing defaults. | `heat_haze`, `hud`, `motion_blur` | None recorded |
+| Vice City Stories | `SLUS_215.90` | 1.0.0 | 0.1.0 | Menu frames, game timing and HUD scaling. | `hud`, `menu_frames`, `timing` | None recorded |
+
 ## Browse by console
 
 The [console index](console-index.json) lists the latest production profiles where available. Before production activation it lists preview profiles. PlayStation 2 has installable profiles. PSP, PlayStation and PlayStation Vita have reserved categories for future kits.

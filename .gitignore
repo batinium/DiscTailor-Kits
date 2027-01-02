@@ -16,3 +16,5 @@
 !/kits/*/*/*/*/
 !/kits/*/*/*/*/profile.json
 !/catalog.json
+!/catalogue.json
+!/mods.json

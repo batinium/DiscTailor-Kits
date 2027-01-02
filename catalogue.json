@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "projects": {
+    "bully": {
+      "repository": "batinium/DiscTailor"
+    },
+    "sa": {
+      "repository": "batinium/DiscTailor"
+    },
+    "lcs": {
+      "repository": "batinium/DiscTailor"
+    },
+    "vcs": {
+      "repository": "batinium/DiscTailor"
+    }
+  },
+  "titles": [
+    {
+      "id": "sa",
+      "project": "sa",
+      "name": "San Andreas",
+      "group": "Grand Theft Auto",
+      "color": 14128721,
+      "art": 0,
+      "state": "available"
+    },
+    {
+      "id": "bully",
+      "project": "bully",
+      "name": "Bully",
+      "group": "Bully",
+      "color": 6788552,
+      "art": 1,
+      "state": "available"
+    },
+    {
+      "id": "lcs",
+      "project": "lcs",
+      "name": "Liberty City Stories",
+      "group": "Grand Theft Auto",
+      "color": 7389845,
+      "art": 2,
+      "state": "available"
+    },
+    {
+      "id": "vcs",
+      "project": "vcs",
+      "name": "Vice City Stories",
+      "group": "Grand Theft Auto",
+      "color": 10715848,
+      "art": 3,
+      "state": "available"
+    }
+  ],
+  "previews": {
+    "futurama": "Futurama",
+    "portable-ops": "Metal Gear Solid: Portable Ops"
+  }
+}
